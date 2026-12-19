@@ -1,545 +1,838 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en-US" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HUMEON Partners - Workforce & Business Operations Support</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Inter Font Family -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons for Interactive UI Elements -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Tailwind Configuration for Custom Animation and Theme Integration -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    animation: {
-                        'float-slow': 'float 4s ease-in-out infinite',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0px)' },
-                            '50%': { transform: 'translateY(-15px)' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outsourced Bookkeeping for CPA Firms | HUMEON Partners</title>
+  <meta name="description" content="HUMEON Partners provides white-label and outsourced bookkeeping for U.S. CPA firms, including reconciliations, month-end close, AP/AR and payroll support.">
+  <meta name="theme-color" content="#0a0d24">
+  <link rel="canonical" href="https://www.humeonpartners.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="White-Label &amp; Outsourced Bookkeeping for U.S. CPA Firms | HUMEON Partners">
+  <meta property="og:description" content="Flexible white-label and direct outsourced bookkeeping support for U.S. CPA firms, with month-end close, AP/AR and payroll processing support.">
+  <meta property="og:url" content="https://www.humeonpartners.com/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <script>
+    document.documentElement.classList.replace('no-js', 'js');
+    // Failsafe: if the main script never boots, show everything.
+    setTimeout(function () { if (!window.__hp) document.documentElement.classList.add('no-anim'); }, 4500);
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "HUMEON Partners",
+    "url": "https://www.humeonpartners.com/",
+    "description": "White-label and direct outsourced bookkeeping, payroll processing support and accounting operations support for U.S. CPA firms and accounting practices.",
+    "areaServed": {"@type": "Country", "name": "United States"},
+    "serviceType": ["White-label bookkeeping for CPA firms", "Outsourced bookkeeping services", "Accounting and bookkeeping support", "Payroll processing support", "Accounts payable and receivable", "Financial reporting support", "Tax preparation workpaper support", "Audit and year-end support", "Accounting workflow and operational support"],
+    "audience": {"@type": "BusinessAudience", "audienceType": "U.S. CPA firms and accounting practices"}
+  }
+  </script>
 </head>
-<body class="min-h-screen bg-[#f5f7fb] text-gray-900 font-sans antialiased overflow-x-hidden selection:bg-violet-200 selection:text-violet-900">
+<body>
 
-    <!-- Navbar -->
-    <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 border-b border-gray-200/80 transition-all duration-300" id="main-header">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-            <div class="flex items-center gap-3">
-                <img
-                    src="https://raw.githubusercontent.com/humeonnetwork/humeon-site/main/Humeon%20Partners.png"
-                    alt="HUMEON Partners Logo"
-                    class="w-11 h-11 rounded-2xl object-cover shadow-lg hover:scale-105 transition-transform duration-300"
-                    onerror="this.src='https://placehold.co/100x100/6366f1/ffffff?text=HP'"
-                />
-                <div>
-                    <h1 class="font-bold text-xl tracking-wide text-gray-900">HUMEON Partners</h1>
-                    <p class="text-xs sm:text-sm text-gray-500 font-medium">Workforce & Business Operations</p>
-                </div>
-            </div>
+<!-- ───────── Icon sprite ───────── -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 8.5V7a2.5 2.5 0 0 1 2.5-2.5H17a2 2 0 0 1 2 2v1.5"/><rect x="4" y="8.5" width="17" height="11" rx="2.5"/><path d="M16.5 14h.01"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M6 3.5h11a2 2 0 0 1 2 2V20H7.5A2.5 2.5 0 0 1 5 17.500V4.5a1 1 0 0 1 1-1Z"/><path d="M5 17.5A2.5 2.5 0 0 1 7.5 15H19M9 7.500h6M9 10.5h4"/></symbol>
+  <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/><path d="M10 7h3.500a2 2 0 0 1 2 2v5M6.500 10v5a2 2 0 0 0 2 2H14"/></symbol>
+  <symbol id="i-support" viewBox="0 0 24 24"><path d="M4.500 13v-1a7.500 7.500 0 0 1 15 0v1"/><rect x="3" y="13" width="4.500" height="6" rx="1.800"/><rect x="16.500" y="13" width="4.500" height="6" rx="1.800"/><path d="M19 19c0 1.400-1.600 2.500-4 2.500h-2"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.500 9 5 9-5M3 17l9 5 9-5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a7.500 7.500 0 0 1-11 6.600L4 20l1.400-4.600A7.500 7.500 0 1 1 20 12Z"/><path d="M9 11h6M9 14h3.500"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6.500-6.500 4 4L21 7"/><path d="M15 7h6v6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500 21 3Z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20a6.500 6.500 0 0 1 13 0M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.200a6.500 6.500 0 0 1 3.500 5.800"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9.500 12 4l9 5.500M5 10v8M9.500 10v8M14.500 10v8M19 10v8M3 20h18"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.500 8 6 8-6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.500" y="10.500" width="15" height="10" rx="2.500"/><path d="M8 10.500V8a4 4 0 0 1 8 0v2.500"/></symbol>
+</svg>
 
-            <!-- Desktop Nav Links -->
-            <nav class="hidden md:flex gap-8 text-sm font-semibold text-gray-600" id="desktop-menu">
-                <a href="#home" class="nav-link text-violet-600 transition duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-violet-600 after:transform after:scale-x-100 transition-transform">Home</a>
-                <a href="#services" class="nav-link hover:text-violet-600 transition duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-violet-600 after:transform after:scale-x-0 hover:after:scale-x-100 transition-transform">Services</a>
-                <a href="#about" class="nav-link hover:text-violet-600 transition duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-violet-600 after:transform after:scale-x-0 hover:after:scale-x-100 transition-transform">About</a>
-                <a href="#contact" class="nav-link hover:text-violet-600 transition duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-violet-600 after:transform after:scale-x-0 hover:after:scale-x-100 transition-transform">Contact</a>
-            </nav>
+<a class="skip" href="#main">Skip to content</a>
 
-            <!-- Mobile Menu Toggle Button -->
-            <button class="md:hidden flex items-center justify-center p-2 rounded-xl text-gray-600 hover:text-violet-600 hover:bg-gray-100 focus:outline-none transition-colors duration-200" id="mobile-menu-btn" aria-label="Toggle Menu">
-                <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
-            </button>
+<!-- ───────── Preloader ───────── -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__center">
+    <div class="preloader__tile"><img src="assets/humeon-mark.png" alt="" width="96" height="96"></div>
+    <div class="preloader__name"><span>HUMEON</span><small>PARTNERS</small></div>
+  </div>
+  <div class="preloader__foot">
+    <span class="preloader__label">Bookkeeping &amp; Accounting Support for CPA Firms</span>
+    <span class="preloader__count" id="preloaderCount">0</span>
+  </div>
+  <div class="preloader__bar"><i id="preloaderBar"></i></div>
+</div>
+
+<div class="progress" aria-hidden="true"><i id="scrollProgress"></i></div>
+
+<!-- ───────── Header ───────── -->
+<header class="header" id="header">
+  <div class="header__bar">
+    <a class="brand" href="#home" aria-label="HUMEON Partners — home">
+      <img src="assets/humeon-mark.png" alt="" width="38" height="38">
+      <span class="brand__text"><b>HUMEON</b><i>PARTNERS</i></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Primary">
+      <span class="nav__pill" aria-hidden="true"></span>
+      <a href="#services" data-nav>Services</a>
+      <a href="#why" data-nav>Why HUMEON</a>
+      <a href="#process" data-nav>Process</a>
+      <a href="#calendar" data-nav>US Calendar</a>
+      <a href="#platforms" data-nav>Platforms</a>
+      <a href="#about" data-nav>About</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--primary btn--sm" href="#contact">Talk to our team <svg class="i"><use href="#i-arrow"/></svg></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#services"><small>01</small>Services</a>
+    <a href="#why"><small>02</small>Why HUMEON</a>
+    <a href="#process"><small>03</small>Process</a>
+    <a href="#calendar"><small>04</small>US Calendar</a>
+    <a href="#platforms"><small>05</small>Platforms</a>
+    <a href="#about"><small>06</small>About</a>
+    <a href="#contact"><small>07</small>Contact</a>
+  </nav>
+  <p>We typically respond within 24 business hours.</p>
+</div>
+
+<!-- ───────── Hero ───────── -->
+<section class="hero" id="home">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="aurora aurora--1" data-drift="0.18"></div>
+    <div class="aurora aurora--2" data-drift="0.32"></div>
+    <div class="aurora aurora--3" data-drift="0.1"></div>
+    <div class="hero__grid" data-drift="0.08"></div>
+  </div>
+
+  <div class="container hero__inner" id="heroInner">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--light" data-reveal><span class="pulse"></span>White-Label &amp; Outsourced Bookkeeping for U.S. CPA Firms</p>
+      <h1 class="hero__title" data-split>Your flexible partner for <em>white-label and outsourced bookkeeping.</em></h1>
+      <p class="hero__lead" data-reveal data-delay="450">HUMEON Partners provides white-label and direct outsourced bookkeeping support for U.S. CPA firms — from transaction processing and reconciliations to month-end close, AP/AR and payroll support. We work within your existing systems, procedures and review processes.</p>
+      <div class="hero__cta" data-reveal data-delay="560">
+        <a class="btn btn--primary" href="#contact" data-magnetic>Talk to our team <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost" href="#services" data-magnetic>Explore services</a>
+      </div>
+      <ul class="hero__facts" data-reveal data-delay="680">
+        <li><strong>U.S. focused</strong><span>One market. Clear delivery focus.</span></li>
+        <li><strong>7 services</strong><span>Connected accounting support</span></li>
+        <li><strong>4 steps</strong><span>From first conversation to ongoing support</span></li>
+      </ul>
+    </div>
+
+    <!-- Illustrative operations console -->
+    <div class="hero__visual" aria-hidden="true" data-reveal="fade" data-delay="300">
+      <div class="console">
+        <div class="ring ring--1"></div>
+        <div class="ring ring--2"></div>
+        <div class="console__glow"></div>
+
+        <div class="layer layer--run" data-depth="14">
+          <div class="glass run">
+            <header class="run__head">
+              <div><span class="mono">Payroll run</span><strong>Biweekly cycle</strong></div>
+              <span class="pill pill--ok"><i></i>On schedule</span>
+            </header>
+            <ul class="run__list">
+              <li style="--i:0"><span class="tick"><svg class="i"><use href="#i-check"/></svg></span>Timesheets collected</li>
+              <li style="--i:1"><span class="tick"><svg class="i"><use href="#i-check"/></svg></span>Changes &amp; deductions reviewed</li>
+              <li style="--i:2"><span class="tick"><svg class="i"><use href="#i-check"/></svg></span>Pay run prepared for approval</li>
+              <li style="--i:3"><span class="tick"><svg class="i"><use href="#i-check"/></svg></span>Reports delivered</li>
+            </ul>
+            <div class="run__bar"><span></span></div>
+            <footer class="run__foot"><span>Status visible to your team</span><span class="mono">4 / 4</span></footer>
+          </div>
         </div>
 
-        <!-- Mobile Nav Menu (Hidden by default) -->
-        <div class="hidden md:hidden bg-white/95 border-b border-gray-200 transition-all duration-300 shadow-xl overflow-hidden" id="mobile-menu">
-            <div class="px-4 pt-2 pb-6 space-y-3">
-                <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition">Home</a>
-                <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition">Services</a>
-                <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition">About</a>
-                <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition">Contact</a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="home" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 lg:gap-14 items-center">
-        <div class="space-y-6 lg:space-y-8">
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-violet-100 text-violet-700 text-xs sm:text-sm font-semibold tracking-wide shadow-sm">
-                <span class="w-2 h-2 rounded-full bg-violet-600 animate-pulse"></span>
-                Modern Operational Support
-            </div>
-
-            <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-[1.15] tracking-tight">
-                Operational support designed to reduce workflow pressure and improve business consistency.
-            </h2>
-
-            <p class="text-lg sm:text-xl text-gray-600 leading-relaxed font-normal">
-                HUMEON Partners supports businesses through payroll coordination, bookkeeping assistance, workflow management, and operational support designed around organized execution and responsive communication.
-            </p>
-
-            <div class="bg-white/85 backdrop-blur-sm border border-violet-100 rounded-3xl p-6 sm:p-8 shadow-xl hover:shadow-2xl transition-shadow duration-300 max-w-2xl space-y-4">
-                <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
-                    Many businesses already use payroll and accounting software — but operational challenges still arise through delayed follow-ups, inconsistent workflows, communication gaps, and growing administrative pressure.
-                </p>
-
-                <p class="text-base sm:text-lg text-gray-700 leading-relaxed pt-2 border-t border-gray-100">
-                    HUMEON Partners helps reduce operational workload through structured coordination, organized support processes, and dependable workflow management so internal teams can focus more on business priorities, client relationships, and growth.
-                </p>
-            </div>
-
-            <div class="flex flex-wrap gap-4 pt-4">
-                <a
-                    href="#services"
-                    class="px-8 py-4 rounded-2xl bg-gradient-to-r from-violet-600 to-blue-500 text-white font-semibold shadow-lg hover:shadow-violet-500/30 hover:shadow-2xl hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 flex items-center gap-2"
-                >
-                    <span>Know More</span>
-                    <i class="fa-solid fa-arrow-right text-xs"></i>
-                </a>
-
-                <a
-                    href="#contact"
-                    class="px-8 py-4 rounded-2xl border border-gray-300 bg-white hover:border-violet-500 hover:text-violet-600 hover:shadow-md active:scale-[0.98] transition-all duration-300 font-semibold text-gray-700"
-                >
-                    Contact Us
-                </a>
-            </div>
+        <div class="layer layer--close" data-depth="30">
+          <div class="glass close">
+            <svg class="donut" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26"/><circle class="donut__val" cx="32" cy="32" r="26"/></svg>
+            <div><span class="mono">Month-end close</span><strong>Accounts reconciled</strong></div>
+          </div>
         </div>
 
-        <div class="relative flex justify-center lg:justify-end py-10 lg:py-0">
-            <!-- Decorative Blurred Glow Backdrop -->
-            <div class="absolute w-72 h-72 sm:w-96 sm:h-96 bg-violet-300/30 blur-[80px] rounded-full top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
-
-            <!-- Floating Image Wrapper -->
-            <div class="relative bg-white rounded-[32px] shadow-2xl p-8 sm:p-12 animate-float-slow border border-gray-100/50 hover:scale-[1.02] transition-transform duration-500">
-                <img
-                    src="https://raw.githubusercontent.com/humeonnetwork/humeon-site/main/Humeon%20Partners.png"
-                    alt="HUMEON Partners Corporate Identity"
-                    class="w-36 h-36 sm:w-48 sm:h-48 object-contain drop-shadow-2xl"
-                    onerror="this.src='https://placehold.co/200x200/6366f1/ffffff?text=HUMEON'"
-                />
-            </div>
+        <div class="layer layer--msg" data-depth="44">
+          <div class="glass msg">
+            <span class="msg__avatar"><svg class="i"><use href="#i-chat"/></svg></span>
+            <div><strong>Follow-up sent</strong><span>Within 24 business hours</span></div>
+          </div>
         </div>
-    </section>
 
-    <!-- Services Section -->
-    <section id="services" class="py-24 bg-white relative">
-        <div class="absolute inset-0 bg-gradient-to-b from-[#f5f7fb]/20 via-white to-[#f5f7fb]/20 pointer-events-none"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center mb-16 lg:mb-20">
-                <p class="text-violet-600 font-extrabold uppercase tracking-widest text-xs sm:text-sm mb-3">Our Services</p>
-                <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-6 max-w-4xl mx-auto leading-tight">
-                    Operational support built around clarity, coordination, and consistency.
-                </h3>
-                <p class="text-gray-600 text-base sm:text-lg lg:text-xl max-w-3xl mx-auto leading-relaxed">
-                    Tailored support solutions designed around evolving business needs, operational coordination, and scalable workflow management.
-                </p>
-            </div>
-
-            <div class="grid lg:grid-cols-2 gap-8 lg:gap-12">
-                <!-- Payroll Card -->
-                <div class="group bg-[#f8f9fd] rounded-[32px] p-8 sm:p-10 border border-gray-200/60 hover:shadow-2xl hover:border-violet-100 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-violet-600 to-blue-500 flex items-center justify-center text-white text-3xl mb-8 shadow-xl shadow-violet-500/15 group-hover:scale-110 transition-transform">
-                            <i class="fa-solid fa-wallet"></i>
-                        </div>
-
-                        <h4 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-5">Payroll Services</h4>
-
-                        <p class="text-gray-600 text-base sm:text-lg leading-relaxed mb-8">
-                            Reliable payroll coordination designed to support workforce accuracy, timely submissions, compliance-related processes, and seamless day-to-day business operations.
-                        </p>
-                    </div>
-
-                    <div class="border-t border-gray-200/80 pt-8 space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed">
-                        <p>
-                            Payroll operations involve far more than salary processing alone. Consistency, timely coordination, organized workflows, and operational accuracy all play a critical role in supporting day-to-day business performance.
-                        </p>
-                        <p class="font-medium text-violet-600">
-                            Our approach emphasizes responsive communication, structured process coordination, and dependable operational support.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Bookkeeping Card -->
-                <div class="group bg-[#f8f9fd] rounded-[32px] p-8 sm:p-10 border border-gray-200/60 hover:shadow-2xl hover:border-violet-100 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-violet-600 to-blue-500 flex items-center justify-center text-white text-3xl mb-8 shadow-xl shadow-violet-500/15 group-hover:scale-110 transition-transform">
-                            <i class="fa-solid fa-chart-line"></i>
-                        </div>
-
-                        <h4 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-5">Accounting & Bookkeeping Support</h4>
-
-                        <p class="text-gray-600 text-base sm:text-lg leading-relaxed mb-8">
-                            Structured bookkeeping support designed to help businesses maintain organized records, financial clarity, and operational efficiency.
-                        </p>
-                    </div>
-
-                    <div class="border-t border-gray-200/80 pt-8 space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed">
-                        <p>
-                            Effective bookkeeping supports more than financial organization — it helps businesses maintain operational visibility, improve workflow consistency, and support informed day-to-day decision-making.
-                        </p>
-                        <p class="font-medium text-violet-600">
-                            HUMEON Partners focuses on practical support, operational consistency, and scalable workflows built for modern dynamics.
-                        </p>
-                    </div>
-                </div>
-            </div>
+        <div class="layer layer--date" data-depth="24">
+          <div class="glass date">
+            <span class="date__day"><small>JAN</small>31</span>
+            <div><span class="mono">On the calendar</span><strong>W-2 · 1099-NEC · 940</strong></div>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </div>
 
-    <!-- Why Humeon Section -->
-    <section class="py-24 bg-[#f5f7fb]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <p class="text-violet-600 font-extrabold uppercase tracking-widest text-xs sm:text-sm mb-3">Why HUMEON</p>
-                <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-5 max-w-3xl mx-auto leading-tight">
-                    Designed around operational consistency and responsive support.
-                </h3>
-            </div>
+  <div class="hero__strip">
+    <div class="container strip">
+      <p class="strip__label">Working alongside the platforms your teams already use</p>
+      <div class="marquee" data-marquee>
+        <ul class="marquee__track">
+          <li>QuickBooks</li><li>Gusto</li><li>ADP</li><li>Xero</li><li>Paychex</li><li>Rippling</li><li>NetSuite</li><li>BILL</li><li>Sage Intacct</li><li>Justworks</li><li>FreshBooks</li><li>Ramp</li><li>TriNet</li><li>Zoho Books</li><li>Expensify</li><li>OnPay</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <!-- Point 1 -->
-                <div class="bg-white rounded-[28px] p-8 shadow-lg hover:shadow-2xl border border-gray-100/85 hover:-translate-y-2 transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-violet-50 flex items-center justify-center text-violet-600 text-2xl mb-6 group-hover:bg-violet-600 group-hover:text-white transition-all duration-300">
-                        <i class="fa-solid fa-arrows-spin"></i>
-                    </div>
-                    <h4 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4">Structured Workflows</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
-                        Reliable operational coordination designed around consistency, clarity, and organized business workflows.
-                    </p>
-                </div>
+<main class="page" id="main">
 
-                <!-- Point 2 -->
-                <div class="bg-white rounded-[28px] p-8 shadow-lg hover:shadow-2xl border border-gray-100/85 hover:-translate-y-2 transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-violet-50 flex items-center justify-center text-violet-600 text-2xl mb-6 group-hover:bg-violet-600 group-hover:text-white transition-all duration-300">
-                        <i class="fa-solid fa-comments"></i>
-                    </div>
-                    <h4 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4">Responsive Communication</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
-                        Focused on timely coordination, dependable communication, and smooth operational collaboration.
-                    </p>
-                </div>
+  <!-- ───────── The gap: scattered → structured ───────── -->
+  <section class="gap" id="gap">
+    <div class="gap__pin">
+      <div class="container gap__grid">
+        <div class="gap__copy">
+          <p class="eyebrow" data-reveal>The gap software doesn't close</p>
+          <h2 class="h2" data-split>Software runs the numbers. <em>Someone still has to run the work.</em></h2>
+          <p class="lead" data-reveal data-delay="150">Accounting firms and growing businesses may already have capable systems in place — yet recurring bookkeeping, payroll tasks, reconciliations, document collection and client deadlines still require people, coordination and consistent follow-through.</p>
+          <p class="lead lead--strong" data-reveal data-delay="250">HUMEON Partners works alongside your team to handle agreed accounting and operational tasks through documented processes, clear handoffs and dependable workflow management.</p>
 
-                <!-- Point 3 -->
-                <div class="bg-white rounded-[28px] p-8 shadow-lg hover:shadow-2xl border border-gray-100/85 hover:-translate-y-2 transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-violet-50 flex items-center justify-center text-violet-600 text-2xl mb-6 group-hover:bg-violet-600 group-hover:text-white transition-all duration-300">
-                        <i class="fa-solid fa-chart-line animate-pulse"></i>
-                    </div>
-                    <h4 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4">Scalable Support</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
-                        Operational support designed to adapt alongside evolving business environments and growing operational needs.
-                    </p>
-                </div>
-            </div>
+          <div class="meter" data-reveal data-delay="350" aria-hidden="true">
+            <span class="meter__label meter__label--before">Without structure</span>
+            <div class="meter__track"><i id="gapMeter"></i></div>
+            <span class="meter__label meter__label--after">With HUMEON</span>
+          </div>
+          <p class="gap__hint" data-reveal data-delay="420" aria-hidden="true">Keep scrolling — watch the week organize itself.</p>
         </div>
-    </section>
 
-    <!-- How We Work Section -->
-    <section class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <p class="text-violet-600 font-extrabold uppercase tracking-widest text-xs sm:text-sm mb-3">How We Work</p>
-                <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-5 leading-tight max-w-4xl mx-auto">
-                    A workflow designed around organized execution and operational visibility.
-                </h3>
-                <p class="text-gray-600 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
-                    Our process is designed to maintain visibility, responsive coordination, and organized operational support throughout each stage of engagement.
-                </p>
-            </div>
-
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-                <!-- Step 01 -->
-                <div class="bg-[#f8f9fd] rounded-[28px] p-8 border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 relative group overflow-hidden">
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-violet-100/30 rounded-full translate-x-12 -translate-y-12 group-hover:scale-150 transition-transform duration-500"></div>
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600 to-blue-500 flex items-center justify-center text-white font-black text-lg mb-6 shadow-md shadow-violet-500/10">
-                        01
-                    </div>
-                    <h4 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4">Initial Discussion</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base relative z-10">
-                        We begin by understanding your current workflows, operational requirements, coordination challenges, and business priorities.
-                    </p>
-                </div>
-
-                <!-- Step 02 -->
-                <div class="bg-[#f8f9fd] rounded-[28px] p-8 border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 relative group overflow-hidden">
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-violet-100/30 rounded-full translate-x-12 -translate-y-12 group-hover:scale-150 transition-transform duration-500"></div>
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600 to-blue-500 flex items-center justify-center text-white font-black text-lg mb-6 shadow-md shadow-violet-500/10">
-                        02
-                    </div>
-                    <h4 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4">Workflow Alignment</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base relative z-10">
-                        Structured processes are aligned around payroll support, bookkeeping coordination, timelines, and communication flow.
-                    </p>
-                </div>
-
-                <!-- Step 03 -->
-                <div class="bg-[#f8f9fd] rounded-[28px] p-8 border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 relative group overflow-hidden">
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-violet-100/30 rounded-full translate-x-12 -translate-y-12 group-hover:scale-150 transition-transform duration-500"></div>
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600 to-blue-500 flex items-center justify-center text-white font-black text-lg mb-6 shadow-md shadow-violet-500/10">
-                        03
-                    </div>
-                    <h4 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4">Execution & Reports</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base relative z-10">
-                        Operational tasks, workflow coordination, and support processes are managed through responsive and organized execution.
-                    </p>
-                </div>
-
-                <!-- Step 04 -->
-                <div class="bg-[#f8f9fd] rounded-[28px] p-8 border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 relative group overflow-hidden">
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-violet-100/30 rounded-full translate-x-12 -translate-y-12 group-hover:scale-150 transition-transform duration-500"></div>
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600 to-blue-500 flex items-center justify-center text-white font-black text-lg mb-6 shadow-md shadow-violet-500/10">
-                        04
-                    </div>
-                    <h4 class="text-xl sm:text-2xl font-bold text-gray-900 mb-4">Ongoing Support</h4>
-                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base relative z-10">
-                        We continue supporting evolving requirements through scalable coordination, consistent workflows, and dependable communication.
-                    </p>
-                </div>
-            </div>
+        <div class="board" id="board" aria-label="Example of operational tasks moving from scattered to organized">
+          <div class="board__frame">
+            <header class="board__head"><span class="mono">This week · Operations</span><span class="board__count"><b id="boardDone">0</b> / 8 on track</span></header>
+            <ul class="board__list">
+              <li class="chip" data-x="-150" data-y="-34" data-r="-9">
+                <span class="chip__icon"><svg class="i"><use href="#i-clock"/></svg></span>
+                <div class="chip__text"><strong>Timesheet approvals</strong><small class="chip__before">Waiting on managers</small><small class="chip__after">Collected &amp; confirmed</small></div>
+                <span class="chip__status"><svg class="i"><use href="#i-check"/></svg></span>
+              </li>
+              <li class="chip" data-x="120" data-y="-12" data-r="7">
+                <span class="chip__icon"><svg class="i"><use href="#i-users"/></svg></span>
+                <div class="chip__text"><strong>New-hire paperwork (W-4, I-9)</strong><small class="chip__before">Two forms missing</small><small class="chip__after">Complete &amp; on file</small></div>
+                <span class="chip__status"><svg class="i"><use href="#i-check"/></svg></span>
+              </li>
+              <li class="chip" data-x="-90" data-y="22" data-r="5">
+                <span class="chip__icon"><svg class="i"><use href="#i-bank"/></svg></span>
+                <div class="chip__text"><strong>Bank reconciliation — operating</strong><small class="chip__before">Three weeks behind</small><small class="chip__after">Reconciled</small></div>
+                <span class="chip__status"><svg class="i"><use href="#i-check"/></svg></span>
+              </li>
+              <li class="chip" data-x="170" data-y="30" data-r="-6">
+                <span class="chip__icon"><svg class="i"><use href="#i-doc"/></svg></span>
+                <div class="chip__text"><strong>Vendor W-9s for 1099s</strong><small class="chip__before">Not requested yet</small><small class="chip__after">Requested &amp; tracked</small></div>
+                <span class="chip__status"><svg class="i"><use href="#i-check"/></svg></span>
+              </li>
+              <li class="chip" data-x="-180" data-y="-8" data-r="10">
+                <span class="chip__icon"><svg class="i"><use href="#i-mail"/></svg></span>
+                <div class="chip__text"><strong>Payroll change requests</strong><small class="chip__before">Scattered across email</small><small class="chip__after">Logged &amp; reviewed</small></div>
+                <span class="chip__status"><svg class="i"><use href="#i-check"/></svg></span>
+              </li>
+              <li class="chip" data-x="100" data-y="-28" data-r="-11">
+                <span class="chip__icon"><svg class="i"><use href="#i-book"/></svg></span>
+                <div class="chip__text"><strong>Month-end close checklist</strong><small class="chip__before">No clear owner</small><small class="chip__after">Owner assigned</small></div>
+                <span class="chip__status"><svg class="i"><use href="#i-check"/></svg></span>
+              </li>
+              <li class="chip" data-x="-120" data-y="26" data-r="-5">
+                <span class="chip__icon"><svg class="i"><use href="#i-cal"/></svg></span>
+                <div class="chip__text"><strong>Quarterly Form 941 workpapers</strong><small class="chip__before">Due date approaching</small><small class="chip__after">Scheduled ahead</small></div>
+                <span class="chip__status"><svg class="i"><use href="#i-check"/></svg></span>
+              </li>
+              <li class="chip" data-x="150" data-y="10" data-r="8">
+                <span class="chip__icon"><svg class="i"><use href="#i-chat"/></svg></span>
+                <div class="chip__text"><strong>Open invoice follow-ups</strong><small class="chip__before">Unanswered for days</small><small class="chip__after">Followed up</small></div>
+                <span class="chip__status"><svg class="i"><use href="#i-check"/></svg></span>
+              </li>
+            </ul>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- About Section -->
-    <section id="about" class="py-24 bg-[#f8f9fd] relative overflow-hidden">
-        <!-- Abstract shape backgrounds -->
-        <div class="absolute top-0 left-0 w-96 h-96 bg-violet-200/20 blur-[100px] rounded-full"></div>
-        <div class="absolute bottom-0 right-0 w-96 h-96 bg-blue-200/20 blur-[100px] rounded-full"></div>
-
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-            <p class="text-violet-600 font-extrabold uppercase tracking-widest text-xs sm:text-sm mb-3">About Us</p>
-
-            <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-8 tracking-tight">
-                About HUMEON Partners
-            </h3>
-
-            <div class="space-y-6 text-gray-600 text-lg sm:text-xl leading-relaxed font-normal">
-                <p>
-                    HUMEON Partners is a modern operational support company focused on helping businesses reduce workflow pressure through payroll coordination, bookkeeping assistance, and structured operational support.
-                </p>
-
-                <p class="pt-2">
-                    Our approach is designed around organized execution, responsive communication, and dependable workflow coordination tailored for evolving business environments.
-                </p>
-            </div>
+  <!-- ───────── Stats ───────── -->
+  <section class="stats" id="stakes">
+    <div class="container">
+      <div class="sec-head sec-head--split">
+        <div>
+          <p class="eyebrow" data-reveal>Why it matters</p>
+          <h2 class="h2" data-split>Consistency builds confidence across <em>payroll and books.</em></h2>
         </div>
-    </section>
+        <p class="lead" data-reveal data-delay="150">Clear processes, organized records and timely communication help teams stay aligned throughout each reporting and payroll cycle.</p>
+      </div>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-24 bg-[#f5f7fb]">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-white rounded-[36px] p-8 md:p-14 shadow-2xl border border-gray-100/80">
-                <div class="text-center mb-12">
-                    <p class="text-violet-600 font-extrabold uppercase tracking-widest text-xs sm:text-sm mb-3">Contact Us</p>
-                    <h3 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight">
-                        Let’s discuss your operational support requirements.
-                    </h3>
-                    <p class="text-gray-600 text-base sm:text-lg">
-                        We typically respond within 24 business hours.
-                    </p>
-                </div>
+      <div class="stats__grid" data-stagger>
+        <article class="stat" data-reveal data-tilt>
+          <div class="stat__dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-on"></i></div>
+          <p class="stat__num">1 <span>in</span> 5</p>
+          <p class="stat__text">U.S. payrolls contain an error.</p>
+          <a class="stat__src" href="https://www.hrdive.com/news/employers-make-15-corrections-per-pay-period-on-average-costing-thousands/640276/" target="_blank" rel="noopener" title="EY survey as reported by HR Dive">EY survey, 2022 <svg class="i"><use href="#i-arrow-ur"/></svg></a>
+        </article>
+        <article class="stat" data-reveal data-tilt>
+          <p class="stat__num"><span class="stat__unit">$</span><b data-count="291">291</b></p>
+          <p class="stat__text">Average cost to correct each payroll error.</p>
+          <a class="stat__src" href="https://www.hrdive.com/news/employers-make-15-corrections-per-pay-period-on-average-costing-thousands/640276/" target="_blank" rel="noopener" title="EY survey as reported by HR Dive">EY survey, 2022 <svg class="i"><use href="#i-arrow-ur"/></svg></a>
+        </article>
+        <article class="stat" data-reveal data-tilt>
+          <p class="stat__num"><b data-count="15">15</b><span class="stat__unit">%</span></p>
+          <p class="stat__text">Top-tier IRS failure-to-deposit penalty on late payroll tax deposits.</p>
+          <a class="stat__src" href="https://www.irs.gov/payments/failure-to-deposit-penalty" target="_blank" rel="noopener">IRS <svg class="i"><use href="#i-arrow-ur"/></svg></a>
+        </article>
+        <article class="stat" data-reveal data-tilt>
+          <p class="stat__num"><b data-count="62.3" data-decimals="1">62.3</b><span class="stat__unit">M</span></p>
+          <p class="stat__text">Americans work at small businesses — 45.9% of U.S. employees.</p>
+          <a class="stat__src" href="https://advocacy.sba.gov/wp-content/uploads/2025/06/United_States_2025-State-Profile.pdf" target="_blank" rel="noopener">SBA Office of Advocacy, 2025 <svg class="i"><use href="#i-arrow-ur"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
 
-                <!-- FormSubmit Integration -->
-                <form
-                    action="https://formsubmit.co/pankaj@humeonpartners.com"
-                    method="POST"
-                    class="grid gap-6"
-                    id="contact-form"
-                >
-                    <!-- FormSubmit Configuration Fields -->
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_subject" value="New Inquiry - HUMEON Partners">
-                    <!-- Standard Success Redirect (optional, FormSubmit standard page is used if left empty, but configured safely) -->
+  <!-- ───────── Services ───────── -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="sec-head sec-head--center">
+        <p class="eyebrow" data-reveal>Our Services</p>
+        <h2 class="h2" data-split>Operational support built around <em>clarity, coordination, and consistency.</em></h2>
+        <p class="lead" data-reveal data-delay="150">Choose a white-label arrangement behind your firm’s brand or work with HUMEON as a direct outsourced delivery partner. Our support is aligned to your workflows, systems and review requirements.</p>
+      </div>
 
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div class="relative">
-                            <input
-                                type="text"
-                                name="name"
-                                id="form-name"
-                                placeholder="Full Name"
-                                class="w-full rounded-2xl border border-gray-200 bg-gray-50/50 px-5 py-4 outline-none focus:border-violet-500 focus:bg-white focus:ring-2 focus:ring-violet-200 transition-all text-gray-800"
-                                required
-                            />
-                        </div>
+      <div class="stack" id="stack">
 
-                        <div class="relative">
-                            <input
-                                type="email"
-                                name="email"
-                                id="form-email"
-                                placeholder="Email Address"
-                                class="w-full rounded-2xl border border-gray-200 bg-gray-50/50 px-5 py-4 outline-none focus:border-violet-500 focus:bg-white focus:ring-2 focus:ring-violet-200 transition-all text-gray-800"
-                                required
-                            />
-                        </div>
-                    </div>
+        <article class="svc svc--violet" style="--i:0">
+          <div class="svc__main">
+            <div class="svc__tag"><span class="mono">01</span><span class="svc__icon"><svg class="i"><use href="#i-book"/></svg></span></div>
+            <h3 class="svc__title">Accounting &amp; Bookkeeping</h3>
+            <p class="svc__lead">Accurate, well-organised books that give accounting firms and businesses a dependable foundation for reporting, review and decision-making.</p>
+            <p class="svc__body">We support the recurring work behind reliable financial records — from transaction processing and reconciliations to month-end close preparation and catch-up projects. Work is completed to your chart of accounts, documented procedures and review requirements.</p>
+            <a class="link" href="#contact">Discuss bookkeeping support <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__side">
+            <p class="mono">What's included</p>
+            <ul class="checks">
+              <li><svg class="i"><use href="#i-check"/></svg>Transaction coding, categorisation &amp; ledger maintenance</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Bank, credit-card &amp; balance-sheet reconciliations</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Journal entries and supporting schedules</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Month-end and year-end close assistance</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Catch-up, clean-up and backlog bookkeeping</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Workpapers and records prepared for review</li>
+            </ul>
+          </div>
+        </article>
 
-                    <div class="relative">
-                        <input
-                            type="text"
-                            name="company"
-                            id="form-company"
-                            placeholder="Company Name"
-                            class="w-full rounded-2xl border border-gray-200 bg-gray-50/50 px-5 py-4 outline-none focus:border-violet-500 focus:bg-white focus:ring-2 focus:ring-violet-200 transition-all text-gray-800"
-                        />
-                    </div>
+        <article class="svc svc--white" style="--i:1">
+          <div class="svc__main">
+            <div class="svc__tag"><span class="mono">02</span><span class="svc__icon"><svg class="i"><use href="#i-wallet"/></svg></span></div>
+            <h3 class="svc__title">Payroll Processing &amp; Support</h3>
+            <p class="svc__lead">Structured payroll-cycle assistance that helps keep employee information, pay inputs, changes and payroll records organised.</p>
+            <p class="svc__body">From collecting timesheets and maintaining employee changes to preparing payroll inputs and reconciling payroll reports, we support the operational work around each pay run. Final approval, payment release and statutory submissions remain with the authorised client or provider unless separately agreed.</p>
+            <a class="link" href="#contact">Discuss payroll support <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__side">
+            <p class="mono">What's included</p>
+            <ul class="checks">
+              <li><svg class="i"><use href="#i-check"/></svg>Timesheet, attendance and variable-pay collation</li>
+              <li><svg class="i"><use href="#i-check"/></svg>New-hire, employee-change and termination updates</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Payroll input preparation and validation checks</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Deductions, benefits and leave-data coordination</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Payroll registers, variance checks and reconciliations</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Quarterly and year-end payroll information support</li>
+            </ul>
+          </div>
+        </article>
 
-                    <div class="relative">
-                        <textarea
-                            name="message"
-                            id="form-message"
-                            placeholder="Tell us a little about your operational or workflow requirements..."
-                            rows="6"
-                            class="w-full rounded-2xl border border-gray-200 bg-gray-50/50 px-5 py-4 outline-none focus:border-violet-500 focus:bg-white focus:ring-2 focus:ring-violet-200 transition-all text-gray-800 resize-none"
-                            required
-                        ></textarea>
-                    </div>
+        <article class="svc svc--ink" style="--i:2">
+          <div class="svc__main">
+            <div class="svc__tag"><span class="mono">03</span><span class="svc__icon"><svg class="i"><use href="#i-flow"/></svg></span></div>
+            <h3 class="svc__title">Accounts Payable &amp; Receivable</h3>
+            <p class="svc__lead">Organised invoice, payment and collection workflows that help teams maintain visibility over money moving in and out.</p>
+            <p class="svc__body">We assist with the processing and tracking activities that keep supplier and customer accounts current. Approval authority, payment release, credit decisions and client-facing collection strategy remain with your designated team.</p>
+            <a class="link" href="#contact">Discuss AP &amp; AR support <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__side">
+            <p class="mono">What's included</p>
+            <ul class="checks">
+              <li><svg class="i"><use href="#i-check"/></svg>Supplier invoice entry and coding</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Invoice, purchase-order and document matching</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Payment-run preparation and approval tracking</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Customer invoicing and receipt allocation</li>
+              <li><svg class="i"><use href="#i-check"/></svg>AR ageing reports and follow-up coordination</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Vendor and customer account reconciliations</li>
+            </ul>
+          </div>
+        </article>
 
-                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-                        <button
-                            type="submit"
-                            class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-gradient-to-r from-violet-600 to-blue-500 text-white font-semibold shadow-lg hover:shadow-violet-500/35 hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer"
-                        >
-                            <span>Send Inquiry</span>
-                            <i class="fa-solid fa-paper-plane text-sm"></i>
-                        </button>
-                        
-                        <p class="text-xs text-gray-400 text-center sm:text-right flex items-center gap-2">
-                            <i class="fa-solid fa-lock"></i> Secure form delivery by FormSubmit.
-                        </p>
-                    </div>
-                </form>
-            </div>
+        <article class="svc svc--lilac" style="--i:3">
+          <div class="svc__main">
+            <div class="svc__tag"><span class="mono">04</span><span class="svc__icon"><svg class="i"><use href="#i-trend"/></svg></span></div>
+            <h3 class="svc__title">Financial Reporting &amp; Analysis</h3>
+            <p class="svc__lead">Consistent reporting packs and supporting schedules that help decision-makers understand financial performance.</p>
+            <p class="svc__body">We help assemble and maintain reporting information from the underlying books, following the reporting format and accounting policies specified by your firm or finance team. Reports are prepared for review and discussion, not as a substitute for professional judgement.</p>
+            <a class="link" href="#contact">Discuss reporting support <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__side">
+            <p class="mono">What's included</p>
+            <ul class="checks">
+              <li><svg class="i"><use href="#i-check"/></svg>Profit &amp; loss and balance-sheet schedules</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Cash-flow information and supporting schedules</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Budget-versus-actual data collation</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Month-on-month variance summaries</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Management-reporting pack preparation</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Reconciliation and review-ready workpapers</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="svc svc--white" style="--i:4">
+          <div class="svc__main">
+            <div class="svc__tag"><span class="mono">05</span><span class="svc__icon"><svg class="i"><use href="#i-doc"/></svg></span></div>
+            <h3 class="svc__title">Tax Preparation Support</h3>
+            <p class="svc__lead">Organised records, reconciliations and workpapers to support your tax professionals during preparation and review.</p>
+            <p class="svc__body">We assist with gathering financial information, mapping accounts, preparing schedules and tracking missing documents against your checklist. Tax positions, technical advice, final returns, approval and filing are handled by the appropriately authorised tax professional.</p>
+            <a class="link" href="#contact">Discuss tax support <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__side">
+            <p class="mono">What's included</p>
+            <ul class="checks">
+              <li><svg class="i"><use href="#i-check"/></svg>Tax-ready trial balances and general-ledger extracts</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Income and expense supporting schedules</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Fixed-asset and depreciation data schedules</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Reconciliation of bookkeeping records</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Information and document-request tracking</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Workpaper assembly for professional review</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="svc svc--ink" style="--i:5">
+          <div class="svc__main">
+            <div class="svc__tag"><span class="mono">06</span><span class="svc__icon"><svg class="i"><use href="#i-layers"/></svg></span></div>
+            <h3 class="svc__title">Audit &amp; Year-End Support</h3>
+            <p class="svc__lead">Well-indexed schedules and supporting documentation to help accounting teams prepare for year-end and audit requests.</p>
+            <p class="svc__body">We help organise the evidence behind the numbers — reconciliations, lead schedules, account breakdowns and document requests — using the templates and instructions provided by your firm. Audit opinions, assurance conclusions and sign-off remain with the appointed professionals.</p>
+            <a class="link" href="#contact">Discuss year-end support <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__side">
+            <p class="mono">What's included</p>
+            <ul class="checks">
+              <li><svg class="i"><use href="#i-check"/></svg>Year-end account schedules and lead sheets</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Bank, debtors, creditors and balance-sheet support</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Sample and document-request coordination</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Fixed-asset and accrual/prepayment schedules</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Audit-file organisation and evidence indexing</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Open-item tracking and query follow-ups</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="svc svc--violet" style="--i:6">
+          <div class="svc__main">
+            <div class="svc__tag"><span class="mono">07</span><span class="svc__icon"><svg class="i"><use href="#i-support"/></svg></span></div>
+            <h3 class="svc__title">Accounting Workflow &amp; Operational Support</h3>
+            <p class="svc__lead">Practical coordination that helps accounting firms and finance teams keep recurring work moving, visible and properly handed over.</p>
+            <p class="svc__body">We support the workflow surrounding client accounting — task calendars, document collection, job status, internal handoffs and routine follow-ups. Your team retains client ownership, professional review and decisions while we help keep agreed tasks on track.</p>
+            <a class="link" href="#contact">Discuss workflow support <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__side">
+            <p class="mono">What's included</p>
+            <ul class="checks">
+              <li><svg class="i"><use href="#i-check"/></svg>Recurring task calendars and close checklists</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Client document collection and status tracking</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Job setup, workflow updates and handoffs</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Approval routing, reminders and query logs</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Practice-management and admin coordination</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Regular progress updates and exception reporting</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+      <p class="fineprint" data-reveal>All services are delivered within an agreed scope, documented workflow and access permissions. HUMEON provides preparation and operational support; client-side authorised professionals retain responsibility for technical decisions, final review, approval and statutory submissions unless a different arrangement is expressly agreed and permitted.</p>
+    </div>
+  </section>
+
+  <!-- ───────── Kinetic band ───────── -->
+  <div class="band" aria-hidden="true">
+    <div class="band__row" data-hscroll="-0.22"><span>Clarity</span><i></i><span>Coordination</span><i></i><span>Consistency</span><i></i><span>Clarity</span><i></i><span>Coordination</span><i></i><span>Consistency</span></div>
+    <div class="band__row band__row--outline" data-hscroll="0.22"><span>Organized execution</span><i></i><span>Responsive communication</span><i></i><span>Organized execution</span><i></i><span>Responsive communication</span></div>
+  </div>
+
+  <!-- ───────── Why HUMEON ───────── -->
+  <section class="why" id="why">
+    <div class="why__bg" aria-hidden="true"><div class="aurora aurora--4" data-parallax="-0.12"></div><div class="aurora aurora--5" data-parallax="0.1"></div></div>
+    <div class="container">
+      <div class="sec-head sec-head--split">
+        <div>
+          <p class="eyebrow eyebrow--light" data-reveal>Why HUMEON</p>
+          <h2 class="h2" data-split>Designed around operational consistency and <em>responsive support.</em></h2>
         </div>
-    </section>
+        <p class="lead lead--light" data-reveal data-delay="150">Our approach combines dependable outsourced bookkeeping delivery with flexible engagement models. Work with HUMEON behind your firm’s brand through a white-label arrangement, or engage our team directly as your outsourced accounting support partner.</p>
+      </div>
 
-    <!-- Footer Section -->
-    <footer class="bg-white border-t border-gray-200 py-12 relative z-10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div class="text-center md:text-left">
-                <h4 class="font-extrabold text-xl text-gray-900 tracking-wide">HUMEON Partners</h4>
-                <p class="text-gray-500 mt-1 text-sm font-medium">
-                    Workforce & Business Operations Support
-                </p>
-            </div>
+      <div class="bento" data-stagger>
+        <article class="spot bento__a" data-reveal>
+          <span class="spot__icon"><svg class="i"><use href="#i-layers"/></svg></span>
+          <h3>Structured Workflows</h3>
+          <p>Reliable operational coordination designed around consistency, clarity, and organized business workflows.</p>
+          <div class="viz viz--rows" aria-hidden="true">
+            <div><i></i><span style="--w:78%"></span><b></b></div>
+            <div><i></i><span style="--w:62%"></span><b></b></div>
+            <div><i></i><span style="--w:88%"></span><b></b></div>
+            <div><i></i><span style="--w:54%"></span><b></b></div>
+          </div>
+        </article>
 
-            <div class="flex items-center gap-6 text-gray-400 text-lg">
-                <a href="#home" class="hover:text-violet-600 transition" aria-label="Go to Home"><i class="fa-solid fa-house"></i></a>
-                <a href="#contact" class="hover:text-violet-600 transition" aria-label="Contact support"><i class="fa-solid fa-envelope"></i></a>
-                <a href="#services" class="hover:text-violet-600 transition" aria-label="Our services"><i class="fa-solid fa-briefcase"></i></a>
-            </div>
+        <article class="spot bento__b" data-reveal>
+          <span class="spot__icon"><svg class="i"><use href="#i-chat"/></svg></span>
+          <h3>Responsive Communication</h3>
+          <p>Focused on timely coordination, dependable communication, and smooth operational collaboration.</p>
+          <div class="viz viz--clock" aria-hidden="true">
+            <p class="viz__big"><b data-count="24">24</b><span>business hours<br>typical response</span></p>
+          </div>
+        </article>
 
-            <div class="text-gray-400 text-xs sm:text-sm text-center md:text-right font-medium">
-                &copy; 2026 HUMEON Partners. All rights reserved.
-            </div>
+        <article class="spot bento__c" data-reveal>
+          <span class="spot__icon"><svg class="i"><use href="#i-trend"/></svg></span>
+          <h3>Scalable Support</h3>
+          <p>Operational support designed to adapt alongside evolving business environments and growing operational needs.</p>
+          <div class="viz viz--bars" aria-hidden="true"><i style="--h:28%"></i><i style="--h:40%"></i><i style="--h:52%"></i><i style="--h:66%"></i><i style="--h:82%"></i><i style="--h:100%"></i></div>
+        </article>
+
+        <article class="spot bento__d" data-reveal>
+          <div>
+            <h3>Your software stays. <em>The pressure goes.</em></h3>
+            <p>Choose white-label delivery behind your firm’s brand or a direct outsourced partnership with HUMEON. In either model, we work within your approved accounting and payroll systems, documented procedures and review controls.</p>
+          </div>
+          <a class="btn btn--light" href="#platforms">See the platforms <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── Process ───────── -->
+  <section class="process" id="process">
+    <div class="container process__grid">
+      <div class="process__copy">
+        <p class="eyebrow" data-reveal>How We Work</p>
+        <h2 class="h2" data-split>A workflow designed around organized execution and <em>operational visibility.</em></h2>
+        <p class="lead" data-reveal data-delay="150">Whether you choose white-label bookkeeping or direct outsourced support, we agree the scope, access, communication, review points and handoffs before work begins.</p>
+        <a class="btn btn--dark" href="#contact" data-reveal data-delay="250" data-magnetic>Start with a conversation <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="steps" id="steps">
+        <span class="steps__line" aria-hidden="true"><i></i></span>
+        <ol class="steps__list">
+        <li class="step" data-reveal>
+          <span class="step__num">01</span>
+          <h3>Initial Discussion</h3>
+          <p>We begin by understanding your current workflows, operational requirements, coordination challenges, and business priorities.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__num">02</span>
+          <h3>Workflow Alignment</h3>
+          <p>Structured processes are aligned around payroll support, bookkeeping coordination, timelines, and communication flow.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__num">03</span>
+          <h3>Execution &amp; Reports</h3>
+          <p>Operational tasks, workflow coordination, and support processes are managed through responsive and organized execution.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__num">04</span>
+          <h3>Ongoing Support</h3>
+          <p>We continue supporting evolving requirements through scalable coordination, consistent workflows, and dependable communication.</p>
+        </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── US Calendar ───────── -->
+  <section class="calendar" id="calendar">
+    <div class="container">
+      <div class="sec-head sec-head--split">
+        <div>
+          <p class="eyebrow" data-reveal>The U.S. payroll year</p>
+          <h2 class="h2" data-split>The dates that can't slip — <em>kept on the calendar.</em></h2>
         </div>
-    </footer>
+        <p class="lead" data-reveal data-delay="150">Federal payroll obligations follow a fixed rhythm. We track it alongside your pay cycles so preparation starts early, not the week it's due.</p>
+      </div>
 
-    <!-- Interactive Pure Vanilla JS Implementation -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const header = document.getElementById('main-header');
-            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const menuIcon = document.getElementById('menu-icon');
-            const navLinks = document.querySelectorAll('.nav-link');
-            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
-            const sections = document.querySelectorAll('section[id]');
+      <div class="year" data-reveal aria-hidden="true">
+        <div class="year__line"><i></i></div>
+        <ol class="year__months">
+          <li>Jan<button class="year__dot" data-cal="jan" tabindex="-1"></button></li><li>Feb</li><li>Mar</li>
+          <li>Apr<button class="year__dot" data-cal="apr" tabindex="-1"></button></li><li>May</li><li>Jun</li>
+          <li>Jul<button class="year__dot" data-cal="jul" tabindex="-1"></button></li><li>Aug</li><li>Sep</li>
+          <li>Oct<button class="year__dot" data-cal="oct" tabindex="-1"></button></li><li>Nov</li><li>Dec</li>
+        </ol>
+      </div>
 
-            // 1. Sticky Header Shadow and Sizing Effect
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 20) {
-                    header.classList.add('shadow-md', 'py-2');
-                    header.classList.remove('py-4');
-                } else {
-                    header.classList.remove('shadow-md', 'py-2');
-                    header.classList.add('py-4');
-                }
-            });
+      <div class="cal" data-stagger>
+        <article class="cal__card cal__card--feature" data-reveal data-cal="jan">
+          <p class="cal__date"><span>Jan</span>31</p>
+          <h3>Year-end wrap</h3>
+          <ul class="tags"><li>Form W-2 to employees &amp; SSA</li><li>Form 1099-NEC</li><li>Form 940 (FUTA)</li><li>Q4 Form 941</li></ul>
+        </article>
+        <article class="cal__card" data-reveal data-cal="apr">
+          <p class="cal__date"><span>Apr</span>30</p>
+          <h3>First quarter</h3>
+          <ul class="tags"><li>Q1 Form 941</li><li>State quarterly wage reports</li></ul>
+        </article>
+        <article class="cal__card" data-reveal data-cal="jul">
+          <p class="cal__date"><span>Jul</span>31</p>
+          <h3>Second quarter</h3>
+          <ul class="tags"><li>Q2 Form 941</li><li>State quarterly wage reports</li></ul>
+        </article>
+        <article class="cal__card" data-reveal data-cal="oct">
+          <p class="cal__date"><span>Oct</span>31</p>
+          <h3>Third quarter</h3>
+          <ul class="tags"><li>Q3 Form 941</li><li>State quarterly wage reports</li></ul>
+        </article>
+        <article class="cal__card cal__card--soft" data-reveal>
+          <p class="cal__date cal__date--text">Every pay run</p>
+          <h3>Tax deposits</h3>
+          <ul class="tags"><li>Federal deposits — monthly or semiweekly</li><li>State withholding</li></ul>
+        </article>
+        <article class="cal__card cal__card--soft" data-reveal>
+          <p class="cal__date cal__date--text">Every new hire</p>
+          <h3>Onboarding records</h3>
+          <ul class="tags"><li>Form W-4</li><li>Form I-9 within 3 business days</li><li>State new-hire report within 20 days</li></ul>
+        </article>
+      </div>
 
-            // 2. Mobile Hamburger Toggle Handling
-            mobileMenuBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                const isHidden = mobileMenu.classList.contains('hidden');
-                
-                if (isHidden) {
-                    mobileMenu.classList.remove('hidden');
-                    menuIcon.classList.remove('fa-bars');
-                    menuIcon.classList.add('fa-xmark');
-                } else {
-                    mobileMenu.classList.add('hidden');
-                    menuIcon.classList.remove('fa-xmark');
-                    menuIcon.classList.add('fa-bars');
-                }
-            });
+      <p class="fineprint" data-reveal>General federal dates for calendar-year employers; deadlines move to the next business day when they fall on a weekend or holiday, and state rules vary. For information only — not tax or legal advice. Source: <a href="https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates" target="_blank" rel="noopener">IRS employment tax due dates</a>.</p>
+    </div>
+  </section>
 
-            // Close mobile menu if clicked outside
-            document.addEventListener('click', (e) => {
-                if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
-                    mobileMenu.classList.add('hidden');
-                    menuIcon.classList.remove('fa-xmark');
-                    menuIcon.classList.add('fa-bars');
-                }
-            });
+  <!-- ───────── Platforms ───────── -->
+  <section class="platforms" id="platforms">
+    <div class="container">
+      <div class="sec-head sec-head--center">
+        <p class="eyebrow" data-reveal>Platforms</p>
+        <h2 class="h2" data-split>We work inside the tools <em>you already trust.</em></h2>
+        <p class="lead" data-reveal data-delay="150">Keep your payroll provider and your accounting system. We bring the structure, follow-through, and coordination around them.</p>
+      </div>
 
-            // Close mobile menu on clicking any navigation link
-            mobileNavLinks.forEach(link => {
-                link.addEventListener('click', () => {
-                    mobileMenu.classList.add('hidden');
-                    menuIcon.classList.remove('fa-xmark');
-                    menuIcon.classList.add('fa-bars');
-                });
-            });
+      <div class="filters" role="group" aria-label="Filter platforms" data-reveal>
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="payroll">Payroll &amp; HR</button>
+        <button class="filter" data-filter="accounting">Accounting</button>
+        <button class="filter" data-filter="spend">Bills &amp; Spend</button>
+      </div>
 
-            // 3. Dynamic Active Navigation Indicator on Scroll
-            window.addEventListener('scroll', () => {
-                let current = '';
-                const scrollPosition = window.scrollY + 120; // offset
+      <ul class="tiles" id="tiles">
+        <li class="tile" data-cat="accounting"><span class="tile__mark">Q</span><b>QuickBooks</b><small>Accounting</small></li>
+        <li class="tile" data-cat="payroll"><span class="tile__mark">G</span><b>Gusto</b><small>Payroll &amp; HR</small></li>
+        <li class="tile" data-cat="payroll"><span class="tile__mark">A</span><b>ADP</b><small>Payroll &amp; HR</small></li>
+        <li class="tile" data-cat="accounting"><span class="tile__mark">X</span><b>Xero</b><small>Accounting</small></li>
+        <li class="tile" data-cat="payroll"><span class="tile__mark">P</span><b>Paychex</b><small>Payroll &amp; HR</small></li>
+        <li class="tile" data-cat="payroll"><span class="tile__mark">R</span><b>Rippling</b><small>Payroll &amp; HR</small></li>
+        <li class="tile" data-cat="accounting"><span class="tile__mark">N</span><b>NetSuite</b><small>Accounting</small></li>
+        <li class="tile" data-cat="spend"><span class="tile__mark">B</span><b>BILL</b><small>Bills &amp; Spend</small></li>
+        <li class="tile" data-cat="accounting"><span class="tile__mark">S</span><b>Sage Intacct</b><small>Accounting</small></li>
+        <li class="tile" data-cat="payroll"><span class="tile__mark">J</span><b>Justworks</b><small>Payroll &amp; HR</small></li>
+        <li class="tile" data-cat="accounting"><span class="tile__mark">F</span><b>FreshBooks</b><small>Accounting</small></li>
+        <li class="tile" data-cat="spend"><span class="tile__mark">R</span><b>Ramp</b><small>Bills &amp; Spend</small></li>
+        <li class="tile" data-cat="payroll"><span class="tile__mark">T</span><b>TriNet</b><small>Payroll &amp; HR</small></li>
+        <li class="tile" data-cat="accounting"><span class="tile__mark">Z</span><b>Zoho Books</b><small>Accounting</small></li>
+        <li class="tile" data-cat="spend"><span class="tile__mark">E</span><b>Expensify</b><small>Bills &amp; Spend</small></li>
+        <li class="tile" data-cat="payroll"><span class="tile__mark">O</span><b>OnPay</b><small>Payroll &amp; HR</small></li>
+      </ul>
 
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    const sectionHeight = section.offsetHeight;
-                    if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
-                        current = section.getAttribute('id');
-                    }
-                });
+      <p class="fineprint fineprint--center" data-reveal>Product names are trademarks of their respective owners and are listed to describe common client environments. HUMEON Partners is an independent service provider; no affiliation or endorsement is implied.</p>
+    </div>
+  </section>
 
-                // Handle desktop menu styling active state dynamically
-                navLinks.forEach(link => {
-                    link.classList.remove('text-violet-600', 'after:scale-x-100');
-                    link.classList.add('hover:text-violet-600', 'text-gray-600', 'after:scale-x-0');
-                    if (link.getAttribute('href') === `#${current}`) {
-                        link.classList.add('text-violet-600', 'after:scale-x-100');
-                        link.classList.remove('text-gray-600', 'after:scale-x-0');
-                    }
-                });
+  <!-- ───────── About ───────── -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__visual" aria-hidden="true">
+        <div class="about__ring" data-parallax="0.08"></div>
+        <div class="about__card" data-parallax="-0.06">
+          <div class="about__tile" data-tilt><img src="assets/humeon-lockup.png" alt="HUMEON Partners logo" width="720" height="604" loading="lazy"></div>
+        </div>
+        <div class="about__badge" data-parallax="-0.16"><svg class="i"><use href="#i-clock"/></svg><span>Replies within<br><b>24 business hours</b></span></div>
+      </div>
 
-                // Handle mobile menu dynamic active state styling
-                mobileNavLinks.forEach(link => {
-                    link.classList.remove('bg-violet-50', 'text-violet-600');
-                    if (link.getAttribute('href') === `#${current}`) {
-                        link.classList.add('bg-violet-50', 'text-violet-600');
-                    }
-                });
-            });
-        });
-    </script>
+      <div class="about__copy">
+        <p class="eyebrow" data-reveal>About Us</p>
+        <h2 class="h2" data-split>A modern operational support company, <em>built for consistency.</em></h2>
+        <p class="lead" data-reveal data-delay="150">HUMEON Partners provides white-label and direct outsourced bookkeeping and accounting support to U.S. CPA firms and accounting practices. We work as an extension of your delivery team, following your systems, instructions and review process while your firm retains its client relationship and professional oversight.</p>
+        <p class="lead" data-reveal data-delay="220">Our service model brings together bookkeeping, payroll processing support, accounts payable and receivable, financial reporting and workflow coordination — aligned to each firm's systems, procedures and review requirements.</p>
+        <ul class="values" data-stagger>
+          <li data-reveal><b>Organized execution</b><span>Every recurring task has an owner, a date, and a checklist.</span></li>
+          <li data-reveal><b>Responsive communication</b><span>Clear updates and timely replies — no chasing required.</span></li>
+          <li data-reveal><b>Dependable coordination</b><span>The same standard this cycle, next cycle, and at year-end.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── FAQ ───────── -->
+  <section class="faq" id="faq">
+    <div class="container faq__grid">
+      <div class="faq__copy">
+        <p class="eyebrow" data-reveal>Questions</p>
+        <h2 class="h2" data-split>Straight answers, <em>before you ask.</em></h2>
+        <p class="lead" data-reveal data-delay="150">Don't see yours here? Send it over — we typically respond within 24 business hours.</p>
+        <a class="link" href="#contact" data-reveal data-delay="220">Ask a question <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="acc" data-stagger>
+        <div class="acc__item" data-reveal>
+          <button class="acc__q" aria-expanded="false">Do we have to switch our payroll or accounting software?<span class="acc__icon"><svg class="i"><use href="#i-plus"/></svg></span></button>
+          <div class="acc__a"><div><p>No. Many businesses already use payroll and accounting software — the pressure usually comes from the work around it. Where access and permissions are agreed, we work within your existing accounting, payroll and practice-management setup and follow your documented procedures.</p></div></div>
+        </div>
+        <div class="acc__item" data-reveal>
+          <button class="acc__q" aria-expanded="false">What does HUMEON Partners actually handle?<span class="acc__icon"><svg class="i"><use href="#i-plus"/></svg></span></button>
+          <div class="acc__a"><div><p>Bookkeeping, month-end close support, payroll processing support, accounts payable and receivable, financial reporting, tax preparation workpaper support, audit and year-end support, and accounting workflow coordination for U.S. firms. The exact scope is defined during workflow alignment, so responsibilities, timelines, and communication flow are clear before work begins.</p></div></div>
+        </div>
+        <div class="acc__item" data-reveal>
+          <button class="acc__q" aria-expanded="false">Can HUMEON provide white-label bookkeeping under our firm's brand?<span class="acc__icon"><svg class="i"><use href="#i-plus"/></svg></span></button>
+          <div class="acc__a"><div><p>Yes. Under an agreed white-label arrangement, HUMEON can complete specified bookkeeping and accounting support tasks behind your firm's brand. Your firm manages the client relationship, defines the workflow and review requirements, and retains professional oversight. Branding, data access, confidentiality and subcontracting permissions are agreed before work begins.</p></div></div>
+        </div>
+        <div class="acc__item" data-reveal>
+          <button class="acc__q" aria-expanded="false">Can we work with HUMEON directly as an outsourced bookkeeping provider?<span class="acc__icon"><svg class="i"><use href="#i-plus"/></svg></span></button>
+          <div class="acc__a"><div><p>Yes. Your firm can engage HUMEON directly as an external bookkeeping and accounting support partner. We coordinate with your designated team, work within approved systems and permissions, and provide agreed updates and workpapers for your review. The engagement scope and communication model are defined during onboarding.</p></div></div>
+        </div>
+        <div class="acc__item" data-reveal>
+          <button class="acc__q" aria-expanded="false">How quickly will we hear back?<span class="acc__icon"><svg class="i"><use href="#i-plus"/></svg></span></button>
+          <div class="acc__a"><div><p>We typically respond within 24 business hours. Ongoing engagements run on an agreed communication flow, so you always know where things stand.</p></div></div>
+        </div>
+        <div class="acc__item" data-reveal>
+          <button class="acc__q" aria-expanded="false">Do you replace our CPA or tax advisor?<span class="acc__icon"><svg class="i"><use href="#i-plus"/></svg></span></button>
+          <div class="acc__a"><div><p>No. We provide agreed preparation and operational support alongside your accounting firm, CPA, tax advisor or internal finance lead. Professional judgement, final review, approval and statutory filing remain with the appropriately authorised professional.</p></div></div>
+        </div>
+        <div class="acc__item" data-reveal>
+          <button class="acc__q" aria-expanded="false">What does getting started look like?<span class="acc__icon"><svg class="i"><use href="#i-plus"/></svg></span></button>
+          <div class="acc__a"><div><p>Four steps: an initial discussion to understand your workflows and priorities, workflow alignment around timelines and communication, execution with regular reporting, and ongoing support as requirements evolve.</p></div></div>
+        </div>
+        <div class="acc__item" data-reveal>
+          <button class="acc__q" aria-expanded="false">Can support scale as our team grows?<span class="acc__icon"><svg class="i"><use href="#i-plus"/></svg></span></button>
+          <div class="acc__a"><div><p>Yes. Our support is designed to adapt alongside evolving business environments and growing operational needs — more employees, more states, more entities, or simply more volume.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── Contact ───────── -->
+  <section class="contact" id="contact">
+    <div class="contact__bg" aria-hidden="true"><div class="aurora aurora--6" data-parallax="-0.1"></div><div class="aurora aurora--7" data-parallax="0.12"></div><div class="hero__grid"></div></div>
+    <div class="container contact__grid">
+      <div class="contact__copy">
+        <p class="eyebrow eyebrow--light" data-reveal>Contact Us</p>
+        <h2 class="h2 h2--xl" data-split>Let's discuss your <em>bookkeeping support model.</em></h2>
+        <p class="lead lead--light" data-reveal data-delay="150">Tell us about your U.S. CPA firm and whether you need white-label bookkeeping behind your brand or a direct outsourced support partner. Share your workflow and service requirements; we typically respond within 24 business hours.</p>
+        <ol class="next" data-stagger>
+          <li data-reveal><span>1</span>You send a short note about your current setup.</li>
+          <li data-reveal><span>2</span>We reply to schedule an initial discussion.</li>
+          <li data-reveal><span>3</span>You get a clear, aligned workflow — no obligation.</li>
+        </ol>
+      </div>
+
+      <div class="formcard" data-reveal data-delay="200">
+        <form class="form" id="contactForm" action="https://formsubmit.co/pankaj@humeonpartners.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New Inquiry - HUMEON Partners">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form__row">
+            <label class="field"><input type="text" name="name" placeholder=" " autocomplete="name" required><span>Full name</span></label>
+            <label class="field"><input type="email" name="email" placeholder=" " autocomplete="email" required><span>Work email</span></label>
+          </div>
+          <div class="form__row">
+            <label class="field"><input type="text" name="company" placeholder=" " autocomplete="organization"><span>Company name</span></label>
+            <label class="field field--select">
+              <select name="team_size" required>
+                <option value="" selected disabled hidden></option>
+                <option>1–10 employees</option>
+                <option>11–50 employees</option>
+                <option>51–200 employees</option>
+                <option>200+ employees</option>
+              </select><span>Team size</span>
+            </label>
+          </div>
+
+          <fieldset class="choices">
+            <input type="hidden" name="market" value="USA">
+            <legend>What do you need help with?</legend>
+            <label><input type="checkbox" name="interest" value="Accounting & bookkeeping"><span>Bookkeeping</span></label>
+            <label><input type="checkbox" name="interest" value="Payroll processing support"><span>Payroll</span></label>
+            <label><input type="checkbox" name="interest" value="Accounts payable and receivable"><span>AP / AR</span></label>
+            <label><input type="checkbox" name="interest" value="Financial reporting"><span>Reporting</span></label>
+            <label><input type="checkbox" name="interest" value="Tax preparation support"><span>Tax support</span></label>
+            <label><input type="checkbox" name="interest" value="Audit and year-end support"><span>Audit / Year-end</span></label>
+            <label><input type="checkbox" name="interest" value="Workflow and operational support"><span>Workflow</span></label>
+          </fieldset>
+
+          <label class="field field--area"><textarea name="message" rows="4" placeholder=" " required></textarea><span>Tell us about your firm, preferred delivery model and bookkeeping or accounting support requirements</span></label>
+
+          <div class="form__foot">
+            <button class="btn btn--primary" type="submit" data-magnetic><span class="btn__label">Send inquiry</span><svg class="i"><use href="#i-send"/></svg></button>
+            <p class="form__note"><svg class="i"><use href="#i-lock"/></svg>Secure form delivery by FormSubmit.</p>
+          </div>
+          <p class="form__error" role="alert" hidden></p>
+        </form>
+
+        <div class="form__success" id="formSuccess" hidden>
+          <span class="form__success-icon"><svg class="i"><use href="#i-check"/></svg></span>
+          <h3>Inquiry sent.</h3>
+          <p>Thank you — we typically respond within 24 business hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ───────── Footer ───────── -->
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <a class="brand brand--light" href="#home" aria-label="HUMEON Partners — home">
+        <span class="brand__tile"><img src="assets/humeon-mark.png" alt="" width="34" height="34"></span>
+        <span class="brand__text"><b>HUMEON</b><i>PARTNERS</i></span>
+      </a>
+      <p>White-Label &amp; Outsourced Bookkeeping for U.S. CPA Firms.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Footer">
+      <div><h4>Services</h4><a href="#services">Accounting &amp; Bookkeeping</a><a href="#services">Payroll Processing</a><a href="#services">AP &amp; AR</a><a href="#services">Reporting &amp; Tax Support</a></div>
+      <div><h4>Company</h4><a href="#why">Why HUMEON</a><a href="#process">How We Work</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
+      <div><h4>Resources</h4><a href="#calendar">US Calendar</a><a href="#platforms">Platforms</a><a href="#contact">Contact</a></div>
+    </nav>
+  </div>
+  <div class="footer__word" aria-hidden="true"><span data-parallax="-0.08">HUMEON</span></div>
+  <div class="container footer__bottom">
+    <p>&copy; <span id="year">2026</span> HUMEON Partners. All rights reserved.</p>
+    <a class="totop" href="#home">Back to top <svg class="i"><use href="#i-arrow-ur"/></svg></a>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
 </body>
 </html>
